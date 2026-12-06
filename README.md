@@ -4,14 +4,7 @@
 
 ## Install
 
-- 前提
-    - [cargo](https://doc.rust-lang.org/cargo/getting-started/installation.html)をインストールして下さい
-
-以下のコマンドを実行してください。
-
-```bash
-cargo install --git https://github.com/yoshiyuki-140/git-cz-rs.git
-```
+[リリースページ](https://github.com/yoshiyuki-140/git-cz-rs/releases/latest)を参照してください。
 
 ## Usage
 
