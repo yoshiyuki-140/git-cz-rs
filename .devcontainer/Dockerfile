@@ -1,5 +1,4 @@
 FROM mcr.microsoft.com/devcontainers/rust:2-1-trixie
-# FROM mcr.microsoft.com/devcontainers/base:resolute
 
 RUN apt-get update \
     && apt-get -y install --no-install-recommends vim
