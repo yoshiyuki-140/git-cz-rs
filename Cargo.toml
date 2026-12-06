@@ -2,6 +2,7 @@
 name = "git-cz-rs"
 version = "1.1.0"
 edition = "2024"
+repository = "https://github.com/yoshiyuki-140/git-cz-rs"
 
 [workspace.dependencies]
 inquire = "0.7"
