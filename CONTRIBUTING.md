@@ -46,3 +46,10 @@ crates/
 テストコードは単体テストのみとし、定義した処理と同一ファイル内に書いています。
 driver, adapterはユーザやコンピュータとのI/Oの処理であるため、単体テストではなく動作確認で十分としています。
 
+## バージョンの更新手順
+
+1. [Cargo.toml]の`[package]` > `version = "X.X.X"`を更新
+2. 変更をコミット`git add . && git cz-rs`、プッシュ`git push`
+4. タグの更新`git tag vX.X.X`
+5. タグのプッシュ`git push --tags`
+   
