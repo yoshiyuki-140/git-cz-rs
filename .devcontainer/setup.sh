@@ -12,3 +12,6 @@ sed -i 's/^#alias l=/alias l=/' ~/.bashrc
 
 # install cargo-llvm-cov
 cargo install cargo-llvm-cov
+
+# insert a line breaker in front of the prompt `$`
+sed -i 's/\${removecolor}\\\$ /\${removecolor}\\n\\\$ /' ~/.bashrc

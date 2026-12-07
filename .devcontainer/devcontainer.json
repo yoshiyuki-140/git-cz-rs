@@ -54,7 +54,8 @@
         "vscode": {
             "extensions": [
                 "mhutchie.git-graph",
-                "eamodio.gitlens"
+                "eamodio.gitlens",
+                "Anthropic.claude-code"
             ]
         }
     }
