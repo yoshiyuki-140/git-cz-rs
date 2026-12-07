@@ -37,10 +37,11 @@ crates/
 
 And `main.rs` is Composition Root.
 
-## テスト
+## About Test
 
-テストコードは単体テストのみとし、定義した処理と同一ファイル内に書いています。
-driver, adapterはユーザやコンピュータとのI/Oの処理であるため、単体テストではなく動作確認で十分としています。
+Only unit tests are used in this project.
+The `driver` and `adapter` crates interact with external system,
+so they are tested manually.
 
 ## バージョンの更新手順
 
