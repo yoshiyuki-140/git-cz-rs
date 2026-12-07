@@ -7,26 +7,27 @@ This document provides the information for developers.
 This project uses [Development Containers](https://containers.dev/).
 If you are unfamiliar with Dev Containers, please check out the [tutorial](https://code.visualstudio.com/docs/devcontainers/tutorial).
 
-## ファイルごとの責務
+## Responsibility Of Each Crate
 
-`./crates`ディレクトリ配下にライブラリクレートとして各層の責務が存在します。
+The `./crates` directory contains, library crates.
+Each crate has its own responsibility.
 
 ```bash
 $ tree crates/
 crates/
-├── adapter # ユーザとの対話
+├── adapter # handles interaction with the user
 │   ├── Cargo.toml
 │   └── src
 │       └── lib.rs
-├── driver # gitコマンドの実行等, コンピュータとのI/O
+├── driver # executing git commands, and handling file system and other I/O
 │   ├── Cargo.toml
 │   └── src
 │       └── lib.rs
-├── entity # コミットメッセージの型や設定ファイル`cz.json`の型
+├── entity # Data types of commit message or `cz.json`
 │   ├── Cargo.toml
 │   └── src
 │       └── lib.rs
-└── usecase # アプリケーションが行う文字列結合の処理
+└── usecase # Builds prompt options and assembles the commit message.
     ├── Cargo.toml
     └── src
         └── lib.rs
@@ -34,7 +35,7 @@ crates/
 9 directories, 8 files
 ```
 
-これらのクレートを呼び出し、全体の処理を統合するコードが`./src`配下の`main.rs`になります。
+And `main.rs` is Composition Root.
 
 ## テスト
 
