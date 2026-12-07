@@ -1,15 +1,15 @@
 # git-cz-rs
 
-This is very simple commitzen tool.
+This is a very simple Commitizen tool.
 
 ## Install
 
-Please check [Latest Release](https://github.com/yoshiyuki-140/git-cz-rs/releases/latest) about the way of install.
+Please see the [latest release](https://github.com/yoshiyuki-140/git-cz-rs/releases/latest) for how to install.
 
 ## Usage
 
-When you completelly installed git-cz-rs.
-you can just type following commands.
+When you have installed git-cz-rs,
+you can just type the following command.
 
 ```bash
 git cz-rs
@@ -19,6 +19,6 @@ git cz-rs
 
 ## Option
 
-`cz.json` is config file for git-cz-rs.
-git-cz-rs reference the `cz.json` of the most near parent directory.
-if `cz.json` is empty, git-cz-rs use default setting.
+`cz.json` is the configuration file for git-cz-rs.
+git-cz-rs uses the `cz.json` in the nearest parent directory.
+If `cz.json` is empty, git-cz-rs uses the default settings.
