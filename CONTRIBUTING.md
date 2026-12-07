@@ -1,6 +1,11 @@
 # 開発者向け情報
 
-このドキュメントは開発者向けの情報を記載します
+このドキュメントには開発者向けの情報を記載します
+
+## Development Environment
+
+This project uses [Development Containers](https://containers.dev/).
+If you are unfamiliar with Dev Containers, please check out the [tutorial](https://code.visualstudio.com/docs/devcontainers/tutorial).
 
 ## 動作確認方法
 
