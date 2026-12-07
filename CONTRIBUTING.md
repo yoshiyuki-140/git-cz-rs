@@ -43,10 +43,24 @@ Only unit tests are used in this project.
 The `driver` and `adapter` crates interact with external system,
 so they are tested manually.
 
-## バージョンの更新手順
+## How to Release
 
-1. [Cargo.toml]の`[package]` > `version = "X.X.X"`を更新
-2. 変更をコミット`git add . && git cz-rs`、プッシュ`git push`
-4. タグの更新`git tag vX.X.X`
-5. タグのプッシュ`git push --tags`
+1. Update the `version` field in the [package] section of [Cargo.toml](Cargo.toml).
+1. Commit the change:
+    ```bash
+    git add . && git cz-rs
+    ```
+1. Push the commit:
+    ```bash
+    git push
+    ```
+
+1. Create a tag for the new version:
+    ```bash
+    git tag vX.X.X
+    ```
+1. Push the tag:
+    ```bash
+    git push origin vX.X.X`
+    ```
    
