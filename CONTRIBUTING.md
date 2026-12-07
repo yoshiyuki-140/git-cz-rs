@@ -7,16 +7,6 @@ This document provides the information for developers.
 This project uses [Development Containers](https://containers.dev/).
 If you are unfamiliar with Dev Containers, please check out the [tutorial](https://code.visualstudio.com/docs/devcontainers/tutorial).
 
-## 動作確認方法
-
-動作確認は簡単です。
-開発者の環境にインストールしてしまえば良いです。
-
-```bash
-cd git-cz-rs # プロジェクトルートで実行すること
-cargo install --path . # その時点でのソースコードでビルドしてインストール
-```
-
 ## ファイルごとの責務
 
 `./crates`ディレクトリ配下にライブラリクレートとして各層の責務が存在します。
