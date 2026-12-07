@@ -1,0 +1,15 @@
+{
+    "permissions": {
+        "deny": [
+            "Edit",
+            "Write",
+            "NotebookEdit",
+            "Bash(rm *)",
+            "Bash(mv *)",
+            "Bash(cp *)",
+            "Bash(git clean *)",
+            "Bash(git reset *)",
+            "Bash(git checkout *)"
+        ]
+    }
+}
