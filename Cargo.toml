@@ -1,7 +1,8 @@
 [package]
 name = "git-cz-rs"
-version = "1.1.0"
+version = "1.1.1"
 edition = "2024"
+repository = "https://github.com/yoshiyuki-140/git-cz-rs"
 
 [workspace.dependencies]
 inquire = "0.7"
@@ -10,6 +11,11 @@ dirs = "5.0"
 serde_json = "1.0"
 serde = { version = "1.0", features = ["derive"] }
 indexmap = { version = "2.0", features = ["serde"] }
+
+# The profile that 'dist' will build with
+[profile.dist]
+inherits = "release"
+lto = "thin"
 
 [dependencies]
 anyhow = { workspace = true }
