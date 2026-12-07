@@ -20,5 +20,6 @@ git cz-rs
 ## Option
 
 `cz.json` is the configuration file for git-cz-rs.
-git-cz-rs uses the `cz.json` in the nearest parent directory.
-If `cz.json` is empty, git-cz-rs uses the default settings.
+git-cz-rs searches for `cz.json` starting from the current directory and moving up through each parent directory, and uses the first one it finds.
+If no `cz.json` is found, git-cz-rs falls back to `~/cz.json`.
+If neither exists, git-cz-rs uses the default settings.
