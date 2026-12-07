@@ -1,6 +1,6 @@
-# 開発者向け情報
+# Abstract
 
-このドキュメントには開発者向けの情報を記載します
+This document provides the information for developers.
 
 ## Development Environment
 
