@@ -1,37 +1,33 @@
-# 開発者向け情報
+# Abstract
 
-このドキュメントは開発者向けの情報を記載します
+This document provides the information for developers.
 
-## 動作確認方法
+## Development Environment
 
-動作確認は簡単です。
-開発者の環境にインストールしてしまえば良いです。
+This project uses [Development Containers](https://containers.dev/).
+If you are unfamiliar with Dev Containers, please check out the [tutorial](https://code.visualstudio.com/docs/devcontainers/tutorial).
 
-```bash
-cd git-cz-rs # プロジェクトルートで実行すること
-cargo install --path . # その時点でのソースコードでビルドしてインストール
-```
+## Responsibility Of Each Crate
 
-## ファイルごとの責務
-
-`./crates`ディレクトリ配下にライブラリクレートとして各層の責務が存在します。
+The `./crates` directory contains, library crates.
+Each crate has its own responsibility.
 
 ```bash
 $ tree crates/
 crates/
-├── adapter # ユーザとの対話
+├── adapter # handles interaction with the user
 │   ├── Cargo.toml
 │   └── src
 │       └── lib.rs
-├── driver # gitコマンドの実行等, コンピュータとのI/O
+├── driver # executing git commands, and handling file system and other I/O
 │   ├── Cargo.toml
 │   └── src
 │       └── lib.rs
-├── entity # コミットメッセージの型や設定ファイル`cz.json`の型
+├── entity # Data types of commit message or `cz.json`
 │   ├── Cargo.toml
 │   └── src
 │       └── lib.rs
-└── usecase # アプリケーションが行う文字列結合の処理
+└── usecase # Builds prompt options and assembles the commit message.
     ├── Cargo.toml
     └── src
         └── lib.rs
@@ -39,17 +35,32 @@ crates/
 9 directories, 8 files
 ```
 
-これらのクレートを呼び出し、全体の処理を統合するコードが`./src`配下の`main.rs`になります。
+And `main.rs` is Composition Root.
 
-## テスト
+## About Test
 
-テストコードは単体テストのみとし、定義した処理と同一ファイル内に書いています。
-driver, adapterはユーザやコンピュータとのI/Oの処理であるため、単体テストではなく動作確認で十分としています。
+Only unit tests are used in this project.
+The `driver` and `adapter` crates interact with external system,
+so they are tested manually.
 
-## バージョンの更新手順
+## How to Release
 
-1. [Cargo.toml]の`[package]` > `version = "X.X.X"`を更新
-2. 変更をコミット`git add . && git cz-rs`、プッシュ`git push`
-4. タグの更新`git tag vX.X.X`
-5. タグのプッシュ`git push --tags`
+1. Update the `version` field in the [package] section of [Cargo.toml](Cargo.toml).
+1. Commit the change:
+    ```bash
+    git add . && git cz-rs
+    ```
+1. Push the commit:
+    ```bash
+    git push
+    ```
+
+1. Create a tag for the new version:
+    ```bash
+    git tag vX.X.X
+    ```
+1. Push the tag:
+    ```bash
+    git push origin vX.X.X`
+    ```
    
