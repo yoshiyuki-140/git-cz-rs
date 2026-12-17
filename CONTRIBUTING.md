@@ -15,11 +15,11 @@ Each crate has its own responsibility.
 ```bash
 $ tree crates/
 crates/
-├── adapter # handles interaction with the user
+├── adapter # data conversion between usecase and driver
 │   ├── Cargo.toml
 │   └── src
 │       └── lib.rs
-├── driver # executing git commands, and handling file system and other I/O
+├── driver # executing git commands, handling file system and other I/O (for example user interaction)
 │   ├── Cargo.toml
 │   └── src
 │       └── lib.rs
