@@ -37,6 +37,10 @@ crates/
 
 And `main.rs` is Composition Root.
 
+The following graph shows the direction of dependencies between components.
+
+![Architecture Graph](./docs/images/architecture_graph.drawio.svg)
+
 ## About Test
 
 Only unit tests are used in this project.

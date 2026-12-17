@@ -55,7 +55,8 @@
             "extensions": [
                 "mhutchie.git-graph",
                 "eamodio.gitlens",
-                "Anthropic.claude-code"
+                "Anthropic.claude-code",
+                "hediet.vscode-drawio"
             ]
         }
     }
